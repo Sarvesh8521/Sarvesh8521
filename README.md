@@ -1,56 +1,118 @@
-<h1 align="center">Hi 👋, I'm Sarvesh Singh</h1>
-<h3 align="center">Python Backend Developer | Django • FastAPI • REST APIs | MCA @ MIT-WPU</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://sarvesh-resume.vercel.app/" target="_blank">🌐 Portfolio</a> •
-  <a href="https://www.linkedin.com/in/hire-sarvesh/" target="_blank">💼 LinkedIn</a> •
-  <a href="mailto:sarvesh8521@gmail.com">📧 Email</a>
-</p>
+<!-- Wave Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6E40C9&height=120&section=header&animation=twinkling" width="100%"/>
 
----
+<!-- Typing Lines — appear one by one, each erases before next -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=800&color=6E40C9&center=true&vCenter=true&multiline=false&width=600&height=60&lines=Hey+I+am+Sarvesh+Singh+%F0%9F%91%8B;Welcome+to+my+Profile+%F0%9F%9A%80;Building+Cool+Stuffs+%F0%9F%94%A5" alt="Typing SVG" />
+</a>
 
-### 👨‍💻 About Me
+<br/>
 
-- 🔭 Currently interning as **Python Developer** at Auburn Digital Solutions
-- 🏦 Previously at **Kuhoo Finance** — built RESTful APIs with Django & DRF (900+ commits)
-- 🤖 Passionate about **AI/LLM integrations**, **blockchain**, and **secure backend systems**
-- 📍 Based in Pune, India
-- 📫 Reach me at **sarvesh8521@gmail.com**
+<!-- Social Badges -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hire--sarvesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hire-sarvesh/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-vercel-6E40C9?style=for-the-badge&logo=vercel&logoColor=white)](https://sarvesh-resume.vercel.app)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/QdXixji7LO/)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarvesh8521@gmail.com)
 
----
+<br/>
 
-### 🛠️ Tech Stack
+<!-- Counters -->
+![Profile Views](https://komarev.com/ghpvc/?username=Sarvesh8521&style=for-the-badge&color=6E40C9&label=PROFILE+VIEWS)
+[![GitHub followers](https://img.shields.io/github/followers/Sarvesh8521?style=for-the-badge&color=6E40C9&labelColor=0d1117&logo=github)](https://github.com/Sarvesh8521?tab=followers)
 
-**Languages:** Python • C++ • SQL (MySQL, PostgreSQL) • HTML/CSS
-
-**Frameworks:** Django & DRF • FastAPI • Flask
-
-**DevOps & Tools:** Docker • Git/GitHub/GitLab • CI/CD • Postman • Jira • RabbitMQ
-
-**AI/ML:** HuggingFace • ChromaDB • RAG Systems • LLM Integration
-
-**Security:** JWT • RBAC • Secure Coding • Observability & Structured Logging
+</div>
 
 ---
 
-### 🚀 Featured Projects
+## `> whoami`
 
-| Project | Description | Stack |
-|---|---|---|
-| [ADS Finance](https://github.com/Sarvesh8521/Projects) | Full-stack financial management app with budgets, reports & JWT auth | FastAPI, Python |
-| [LocalGPT](https://github.com/Sarvesh8521/LOCAL_GPT) | Offline AI document assistant — no cloud, full privacy | HuggingFace, ChromaDB, Streamlit |
-| [Blockchain File Storage](https://github.com/Sarvesh8521/Blockchain-based-File-Storage) | Decentralized file storage on Ethereum + IPFS | Solidity, Web3.py |
-| [Task Management System](https://github.com/Sarvesh8521/Task-management) | Jira-style team task tracker with RBAC | Django, DRF, PostgreSQL |
+```bash
+$ whoami
+
+  :::'###:::::'######::'##:::'##:'##::: ##::'######::
+  ::'## ##:::'##... ##:. ##:'##:: ###:: ##:'##... ##:
+  :'##:. ##:: ##:::..:::. ####::: ####: ##: ##:::..::
+  '##:::. ##:. ######::::. ##:::: ## ## ##: ##:::::::
+   #########::..... ##:::: ##:::: ##. ####: ##:::::::
+   ##.... ##:'##::: ##:::: ##:::: ##:. ###: ##::: ##:
+   ##:::: ##:. ######::::: ##:::: ##::. ##:. ######::
+  ..:::::..:::......::::::..:::::..::::..:::......::::
+
+  Role     : Software Engineer
+  Stack    : Python · Django · FastAPI · PostgreSQL · Docker
+  AI Layer : RAG · LangChain · ChromaDB · LoRA · LLMs
+  Location : India 🇮🇳
+  Status   : if bugs == 0: ship_it() else: fix_and_repeat()
+```
 
 ---
 
-### 📊 GitHub Stats
+## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sarvesh8521&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarvesh8521&layout=compact&theme=tokyonight" height="165"/>
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,react,js,ts,tailwind,postgres,redis,sqlite,docker,git,linux,nginx,github,vscode,postman,tensorflow,pytorch&perline=10" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=langchain,aws,gcp,bash,celery,playwright,graphql,html,css,figma&perline=10" />
+
+</div>
 
 ---
 
-<p align="center">⚡ <i>"Build things that work, then make them elegant."</i></p>
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sarvesh8521&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=6E40C9&icon_color=6E40C9&text_color=c9d1d9"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarvesh8521&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6E40C9&text_color=c9d1d9"/>
+
+</div>
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Sarvesh8521&theme=tokyonight&hide_border=true&background=0d1117&ring=6E40C9&fire=6E40C9&currStreakLabel=6E40C9)](https://git.io/streak-stats)
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Sarvesh8521&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" />
+
+</div>
+
+---
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+[![Sarvesh's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Sarvesh8521&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=6E40C9&line=6E40C9&point=FFFFFF)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hire-sarvesh/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/QdXixji7LO/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6E40C9?style=for-the-badge&logo=vercel&logoColor=white)](https://sarvesh-resume.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sarvesh8521)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6E40C9&height=100&section=footer&animation=twinkling" width="100%"/>
+
+</div>
