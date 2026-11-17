@@ -11,7 +11,7 @@
 <br/>
 
 <!-- Social Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hire--sarvesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hire-sarvesh/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-singh--sarvesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/singh-sarvesh/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-vercel-6E40C9?style=for-the-badge&logo=vercel&logoColor=white)](https://sarvesh-resume.vercel.app)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sarvesh_00/)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarvesh8521@gmail.com)
